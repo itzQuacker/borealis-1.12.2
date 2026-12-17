@@ -1,0 +1,24 @@
+output
+.idea
+.settings
+.gradle
+.classpath
+.project
+build
+bin
+desktopRuntime/eaglercraft.jar
+desktopRuntime/_eagstorage*
+desktopRuntime/eclipseProject/bin*
+desktopRuntime/hs_err_*
+desktopRuntime/options.txt
+desktopRuntime/_eagstorage.g.dat
+desktopRuntime/filesystem/*
+desktopRuntime/crash-reports/*
+desktopRuntime/downloads/*
+desktopRuntime/screenshots/*
+__pycache__/
+Borealis_1.12.2_Source.zip
+
+# Build outputs and source archives (rebuild with tools/make_offline.py)
+dist/*Offline.html
+dist/*-src.zip

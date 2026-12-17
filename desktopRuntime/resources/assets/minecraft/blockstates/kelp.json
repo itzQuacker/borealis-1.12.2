@@ -1,0 +1,100 @@
+{
+  "variants": {
+    "age=0,surface=false": {
+      "model": "kelp"
+    },
+    "age=0,surface=true": {
+      "model": "kelp_surface"
+    },
+    "age=1,surface=false": {
+      "model": "kelp"
+    },
+    "age=1,surface=true": {
+      "model": "kelp_surface"
+    },
+    "age=2,surface=false": {
+      "model": "kelp"
+    },
+    "age=2,surface=true": {
+      "model": "kelp_surface"
+    },
+    "age=3,surface=false": {
+      "model": "kelp"
+    },
+    "age=3,surface=true": {
+      "model": "kelp_surface"
+    },
+    "age=4,surface=false": {
+      "model": "kelp"
+    },
+    "age=4,surface=true": {
+      "model": "kelp_surface"
+    },
+    "age=5,surface=false": {
+      "model": "kelp"
+    },
+    "age=5,surface=true": {
+      "model": "kelp_surface"
+    },
+    "age=6,surface=false": {
+      "model": "kelp"
+    },
+    "age=6,surface=true": {
+      "model": "kelp_surface"
+    },
+    "age=7,surface=false": {
+      "model": "kelp"
+    },
+    "age=7,surface=true": {
+      "model": "kelp_surface"
+    },
+    "age=8,surface=false": {
+      "model": "kelp"
+    },
+    "age=8,surface=true": {
+      "model": "kelp_surface"
+    },
+    "age=9,surface=false": {
+      "model": "kelp"
+    },
+    "age=9,surface=true": {
+      "model": "kelp_surface"
+    },
+    "age=10,surface=false": {
+      "model": "kelp"
+    },
+    "age=10,surface=true": {
+      "model": "kelp_surface"
+    },
+    "age=11,surface=false": {
+      "model": "kelp"
+    },
+    "age=11,surface=true": {
+      "model": "kelp_surface"
+    },
+    "age=12,surface=false": {
+      "model": "kelp"
+    },
+    "age=12,surface=true": {
+      "model": "kelp_surface"
+    },
+    "age=13,surface=false": {
+      "model": "kelp"
+    },
+    "age=13,surface=true": {
+      "model": "kelp_surface"
+    },
+    "age=14,surface=false": {
+      "model": "kelp"
+    },
+    "age=14,surface=true": {
+      "model": "kelp_surface"
+    },
+    "age=15,surface=false": {
+      "model": "kelp"
+    },
+    "age=15,surface=true": {
+      "model": "kelp_surface"
+    }
+  }
+}

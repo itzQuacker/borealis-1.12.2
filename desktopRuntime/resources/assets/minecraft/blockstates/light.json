@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "level=0": {
+      "model": "light"
+    },
+    "level=1": {
+      "model": "light"
+    },
+    "level=2": {
+      "model": "light"
+    },
+    "level=3": {
+      "model": "light"
+    },
+    "level=4": {
+      "model": "light"
+    },
+    "level=5": {
+      "model": "light"
+    },
+    "level=6": {
+      "model": "light"
+    },
+    "level=7": {
+      "model": "light"
+    },
+    "level=8": {
+      "model": "light"
+    },
+    "level=9": {
+      "model": "light"
+    },
+    "level=10": {
+      "model": "light"
+    },
+    "level=11": {
+      "model": "light"
+    },
+    "level=12": {
+      "model": "light"
+    },
+    "level=13": {
+      "model": "light"
+    },
+    "level=14": {
+      "model": "light"
+    },
+    "level=15": {
+      "model": "light"
+    }
+  }
+}

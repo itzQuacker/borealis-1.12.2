@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hardened_clay"
+    },
+    "facing=south": {
+      "model": "hardened_clay"
+    },
+    "facing=west": {
+      "model": "hardened_clay"
+    },
+    "facing=east": {
+      "model": "hardened_clay"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="und" style="width:100%;height:100%;background-color:black;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+    <meta name="description" content="Borealis Client for Eaglercraft 1.12.2">
+    <meta name="keywords" content="eaglercraft, minecraft">
+    <title>Borealis Client 1.12.2</title>
+    <meta property="og:locale" content="en-US">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Borealis Client 1.12.2">
+    <meta property="og:description" content="this file is not a website, whoever uploaded it to this URL is a dumbass">
+    <script type="text/javascript">
+        "use strict";
+        var relayId = Math.floor(Math.random() * 3);
+
+        // %%%%%%%%% launch options %%%%%%%%%%%%
+
+        window.eaglercraftXOpts = {
+            container: "game_frame",
+            worldsDB: "worlds"
+        };
+
+        // %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    </script>
+    <script type="text/javascript">
+        "use strict";
+        if(typeof window !== "undefined") window.eaglercraftXClientScriptElement = document.currentScript;
+        ${classes_js}
+    </script>
+    <script type="text/javascript">
+        "use strict";
+        (function(){
+            window.eaglercraftXOpts.assetsURI = ${assets_epk};
+
+            var launchInterval = -1;
+            var launchCounter = 1;
+            var launchCountdownNumberElement = null;
+            var launchCountdownProgressElement = null;
+            var launchSkipCountdown = false;
+
+            var launchTick = function() {
+                launchCountdownNumberElement.innerText = "" + Math.floor(6.0 - launchCounter * 0.06);
+                launchCountdownProgressElement.style.width = "" + launchCounter + "%";
+                if(++launchCounter > 100 || launchSkipCountdown) {
+                    clearInterval(launchInterval);
+                    setTimeout(function() {
+                        document.body.removeChild(document.getElementById("launch_countdown_screen"));
+                        document.body.style.backgroundColor = "black";
+                        main();
+                    }, 50);
+                }
+            };
+
+            window.addEventListener("load", function() {
+                launchCountdownNumberElement = document.getElementById("launchCountdownNumber");
+                launchCountdownProgressElement = document.getElementById("launchCountdownProgress");
+                launchInterval = setInterval(launchTick, 50);
+                document.getElementById("skipCountdown").addEventListener("click", function() {
+                    launchSkipCountdown = true;
+                });
+                document.getElementById("skipCountdown").focus();
+                /*
+                document.getElementById("bootMenu").addEventListener("click", function() {
+                    launchSkipCountdown = true;
+                    window.eaglercraftXOpts.showBootMenuOnLaunch = true;
+                });
+                */
+            });
+        })();
+    </script>
+    <link type="image/png" rel="shortcut icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAJNUlEQVR4nK2XSaxl11WGv7X3Ps1t3+3eq46quFRJuY1TIAsjYVmERJaAyIkElhNFSph4BANgQDuIEpgQICgImFhGiiKUWFEG2IogxpEnyCRkEEcxyIVkl/1cqeY19757321Ot/dicG69V2WbiEgs6UhXV3uv/99r/fus/wh1GCBsbT1wYrIofxcNH0+T+GIcR6KKiKxXKSAQQqg3GXP0X1V5rDWICFVVYa092lgUpWZ5cRkxz/Vb0Zd2dl69eQtTbv1odu9/rKqqp9ut1rnRqIeqrhMZVNcEBDQojUbiAVar3BprNPggo83+eLw/HXjv6fW6frlcmbKqRBCcswSF/b0D5ovFtnPuqeXsP18AjAC0Nj74EQ364nC4QbvVrG7c3LXNZuMgVJ698UHfWQugIlAUpZw9e3oFsL19rWGMod1u5p1Oa3bjxu5mq92sfvMzv7H3zD88u5XnhTFGMMbSaKY6GvbDYrmy+/tTxMhHF9MffUdOnry0eTArXtnaGp5qpHHY3r5uRSBNkxKBsqxcVXq5954Lb0yms87NG3ubYiB4pdtt5d1uZwowHk+GWVbYJImDqlIUpbHWoigo+BDQEDh37rRfZYXZ2dm/3uvGl6TRuu/P283O729ubvg33/yxdc4dlRpY91EBWXe7FoUqGCMhjuNyPl8kzllAUK31IcZw3Lt1/wSqsuKuu8743d2pnS8Pv2hEzROjUV/H45kYsxaOCsaYWmQIIgaQOoMYFEFECAGzWmVJFEUKNVExIBaUUHOWY3xUAGE8nslo1FdR84RrpOl5QTmcLSRJYvUhyLHsj2DrxMhtJ1JUtCYkKmIVLBAZMPU+POAVKgiFp5E0tNcb+WvXdtxoOCBN0/POOkMUuXD61FZ59epOkqYx7wxF8WV1VN4aWMEpEgumZXGdGNuJITXg1m3zqiELokuPzD3lqqI7aF67dl3PlmUpSRSpk45AgqYSZ/fdf2HvyhtXT6nWtRIRqrKiN2iHex/8QHH59bfSpBGjViESaFhoCGUSONQVCzIaHYdEFhc5fAgSBUGzgC4qwqSUK5Pr50zPICnoPIiL725Tgn3j1be7D3/wwaoxicN8unRGDAJUvqR/qme++pW/SpMkruUoQqAWWFBlVeRcn+zz8uUf8ZUXnke0LMaLg+jEaHP81v6NobQNtCPsIEHnFbqXYeMYYyOcO98ktk068VB+OH5jaLcg6qVQKqKCKQLJ2T6DQQ8r8q721NHmzGDIQxcu8uQv/DJ/9OW/4/nvfxvfyDtVKJCGQVoW07KYjQjXNLhWm6jncWSK9CxmM6V9oqW+DEIJZaFYYqI84M5tUVUe4ywKlN7r1fGs2D2cJ3EU8cCZE0QGitJzYtDn8V/6cPy1r/8zSh6jAWyFJBA6FrPh0JYgPYMdxDj/VoEvPFqC9mOxvZhKIu498b757qxM98aZc72TiNRXT4Ab0wWf+Ot/tDemM0bttPz0Iw/xhx97NIqcQ1W5dO/dbJ69wGJnH5OXaJajK4/OA0wqfBOC8wRVnM5itBkRyhSSDhJ3iBsdJsteakJkW5QkvnfnrfCqzczn0f5Mrm1fty/amD/4tUeR9bsniMCpM7j2EJkvCNMprJZoWUAVYK7oNEK9x5n+KUyri111cNLFVR3irIvME9euEtKDjHac3EGgmcTm0fefT/fbqREn8tlPfJjICpX3OGt56QevcZAHemd+Bl95zHKJzufocoGUBeorTHuEFDkuuese0laD1nhJ0zVIsoR0npAWjrQw5FNPu22OT6+wtdHkL37r4/Z2UkEVay3P/dsP+cIXn6GpgleDdLuY7gb0B+AD4j2mrEh6HRrLAtdtnWYjilFd0Vpa4lxIcsEVYKsA8xK3ugPrPUPW7IbdFuc3urz6g9eIZhmy0UMGA2yvh2m2cUmKeKGbtnFFgRtNEvpxjBt7kpJaNEVJVa7IfcZsvk9zuXEMJDBb5Dz/7Vfw8xwbRTzw4Dk+dP8ZQgj84oPv56t/+yf86sd+h/l+RlxmmHyBWyZE3ZQkNVgfMaxiWgeC6+8prUbFarwk+JxVPmOVT8mKKUW1ZLYYk8zP3XHavfGUP/v804S9kmbaIxn1+Mu/+QyPPHyBvKg4e2aTX3/8V3j2mZcYyRbkKe6wSVRGxLHFeKFTKfagwoXpjLyoOBj/mLyasswnrIpDSp8RtGKZLcjKwR2j1WjAVBOCFhgqdq/u8N3v/xePPHyhHnqq3H3xAsPWFbYaW6hYJDhMZpFCKfMllc1ZHkxxNyeXSTLPtfGbeM0pq5xwa6aLgBpEzR0VCCKM85LD8S7OjWmd3OTnfvZ9d6zJ8wINHoMhBFBfUISSsloxX00ojWFvvIvbnb5OSxPm2QRnb816i6xnvoitZ/HRLVCG/S5f+NPfJpvOsJHjoYfu4+c/dBHvA8bUxF/+9/9g//B1jJ2jKvhQUfmc0q9YZDPKpM3B4gBXVhkaIgSDSFT7niNlC4b67RJCIISAqrLRavDUpx57102w1gCGb/3Ly3zrn/6VhIgbk8Mj4kE9ilKWJZVPUQUnRAgOg6vLxTGDW+5IC0+avNsn3B5l5dl++ybf/OZL/P2Xv4YUEJziQ3HsihREDILF4BAczmC0dsdmfd7bSqAQRzE723t86ok/xqXR2uq8A7yo2N2ZsH3lOuObEzppg9g1UNXblkvtrgQC9deAwagrSy+Rczhr157ttlBwJiJfeF587nvHvvQdIQLOOpIoYtDqEbQuuXnHWgVQwVkhco6y9OLK3F8RlbsajVSXi8xYe/y1U/cOnDX0N/o/sQWqiq6B13bqGFXqPEbA+0CzlQZRkTL3bxow35iMVzIcbShaO2AxtZjArB1xfZV+0rN2cUf7jp71fmPWuVQYjjZ0Ml4JmG/IpZNPbE5X/pXRZv9UnNpw7e09K0YwRpD/1QH9dKGqhKBoUE6fHfki82Zvd3J9o2EvCcDF4ZMfQe2LvUGTtBX5yd6hyVa5+BB4r57/lPBYY0gbifZHnZAtSnswXoL4j/73/rPfEficgc+HewZPPlZ5nm61m+d6gxYYxZf+/wMfG1kIwsF4wWK+3HaWp14bP/sCfM6s09ckHtj65Im80N9TlcfjxN4dxU54b+H/n8ERKItKi9xfFtHnkli+9OrO12/ewvwffE6Xpl29H74AAAAASUVORK5CYII=">
+</head>
+<body style="margin:0px;width:100%;height:100%;overflow:hidden;background-color:#121212;" id="game_frame">
+    <div style="margin:0px;width:100%;height:100%;font-family:sans-serif;display:flex;align-items:center;user-select:none;" id="launch_countdown_screen">
+        <div style="margin:auto;text-align:center;color:#FFFFFF;">
+            <h1>This file is from <span style="color:#FF5555;">${date}</span></h1>
+            <h2>Game will launch in <span id="launchCountdownNumber">5</span>...</h2>
+            <div style="border:2px solid #FFFFFF;width:100%;height:15px;padding:1px;margin-bottom:20vh;">
+                <div id="launchCountdownProgress" style="background-color:#555555;width:0%;height:100%;"></div>
+            </div>
+            <button id="skipCountdown" autofocus style="padding:10px 20px;font-size:1rem;color:#FFFFFF;background-color:#333333;border:none;cursor:pointer;border-radius:5px;">Skip</button>
+        </div>
+    </div>
+</body>
+</html>

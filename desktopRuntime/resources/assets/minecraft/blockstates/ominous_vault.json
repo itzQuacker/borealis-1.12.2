@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=east,vault_state=active": {
+      "model": "vault_active_ominous",
+      "y": 90
+    },
+    "facing=east,vault_state=ejecting": {
+      "model": "vault_ejecting_reward_ominous",
+      "y": 90
+    },
+    "facing=east,vault_state=inactive": {
+      "model": "vault_ominous",
+      "y": 90
+    },
+    "facing=east,vault_state=unlocking": {
+      "model": "vault_unlocking_ominous",
+      "y": 90
+    },
+    "facing=north,vault_state=active": {
+      "model": "vault_active_ominous"
+    },
+    "facing=north,vault_state=ejecting": {
+      "model": "vault_ejecting_reward_ominous"
+    },
+    "facing=north,vault_state=inactive": {
+      "model": "vault_ominous"
+    },
+    "facing=north,vault_state=unlocking": {
+      "model": "vault_unlocking_ominous"
+    },
+    "facing=south,vault_state=active": {
+      "model": "vault_active_ominous",
+      "y": 180
+    },
+    "facing=south,vault_state=ejecting": {
+      "model": "vault_ejecting_reward_ominous",
+      "y": 180
+    },
+    "facing=south,vault_state=inactive": {
+      "model": "vault_ominous",
+      "y": 180
+    },
+    "facing=south,vault_state=unlocking": {
+      "model": "vault_unlocking_ominous",
+      "y": 180
+    },
+    "facing=west,vault_state=active": {
+      "model": "vault_active_ominous",
+      "y": 270
+    },
+    "facing=west,vault_state=ejecting": {
+      "model": "vault_ejecting_reward_ominous",
+      "y": 270
+    },
+    "facing=west,vault_state=inactive": {
+      "model": "vault_ominous",
+      "y": 270
+    },
+    "facing=west,vault_state=unlocking": {
+      "model": "vault_unlocking_ominous",
+      "y": 270
+    }
+  }
+}

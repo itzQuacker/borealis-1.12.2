@@ -1,0 +1,12 @@
+{
+  "type": "crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:cactus_flower"
+    }
+  ],
+  "result": {
+    "item": "minecraft:dye",
+    "data": 9
+  }
+}

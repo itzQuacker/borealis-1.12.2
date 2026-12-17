@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mangrove_planks"
+    },
+    "facing=south": {
+      "model": "mangrove_planks"
+    },
+    "facing=west": {
+      "model": "mangrove_planks"
+    },
+    "facing=east": {
+      "model": "mangrove_planks"
+    }
+  }
+}

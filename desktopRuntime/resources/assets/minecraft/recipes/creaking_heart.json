@@ -1,0 +1,19 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "L",
+    "R",
+    "L"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:pale_oak_log"
+    },
+    "R": {
+      "item": "minecraft:resin_block"
+    }
+  },
+  "result": {
+    "item": "minecraft:creaking_heart"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:oak_wood"
+    }
+  },
+  "result": {
+    "item": "minecraft:planks",
+    "count": 4,
+    "data": 0
+  },
+  "group": "planks"
+}

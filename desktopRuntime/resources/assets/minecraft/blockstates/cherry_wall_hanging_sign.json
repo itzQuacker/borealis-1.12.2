@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cherry_planks"
+    },
+    "facing=south": {
+      "model": "cherry_planks"
+    },
+    "facing=west": {
+      "model": "cherry_planks"
+    },
+    "facing=east": {
+      "model": "cherry_planks"
+    }
+  }
+}

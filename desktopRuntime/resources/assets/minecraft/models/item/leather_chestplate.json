@@ -1,0 +1,15 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "items/leather_chestplate",
+        "layer1": "items/leather_chestplate_overlay"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "bc_netherite": 1
+            },
+            "model": "item/bc_netherite_chestplate"
+        }
+    ]
+}

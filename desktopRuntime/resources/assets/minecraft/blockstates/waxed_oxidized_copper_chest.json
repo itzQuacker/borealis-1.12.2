@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "oxidized_copper_chest"
+    },
+    "facing=south": {
+      "model": "oxidized_copper_chest"
+    },
+    "facing=west": {
+      "model": "oxidized_copper_chest"
+    },
+    "facing=east": {
+      "model": "oxidized_copper_chest"
+    }
+  }
+}

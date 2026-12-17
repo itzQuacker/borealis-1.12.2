@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "bamboo_planks"
+    },
+    "facing=south": {
+      "model": "bamboo_planks"
+    },
+    "facing=west": {
+      "model": "bamboo_planks"
+    },
+    "facing=east": {
+      "model": "bamboo_planks"
+    }
+  }
+}

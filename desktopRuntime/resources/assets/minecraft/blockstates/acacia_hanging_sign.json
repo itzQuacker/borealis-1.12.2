@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "rotation=0": {
+      "model": "acacia_planks"
+    },
+    "rotation=1": {
+      "model": "acacia_planks"
+    },
+    "rotation=2": {
+      "model": "acacia_planks"
+    },
+    "rotation=3": {
+      "model": "acacia_planks"
+    },
+    "rotation=4": {
+      "model": "acacia_planks"
+    },
+    "rotation=5": {
+      "model": "acacia_planks"
+    },
+    "rotation=6": {
+      "model": "acacia_planks"
+    },
+    "rotation=7": {
+      "model": "acacia_planks"
+    },
+    "rotation=8": {
+      "model": "acacia_planks"
+    },
+    "rotation=9": {
+      "model": "acacia_planks"
+    },
+    "rotation=10": {
+      "model": "acacia_planks"
+    },
+    "rotation=11": {
+      "model": "acacia_planks"
+    },
+    "rotation=12": {
+      "model": "acacia_planks"
+    },
+    "rotation=13": {
+      "model": "acacia_planks"
+    },
+    "rotation=14": {
+      "model": "acacia_planks"
+    },
+    "rotation=15": {
+      "model": "acacia_planks"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "X  ",
+    "XXX",
+    "X X"
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:armadillo_scute"
+    }
+  },
+  "result": {
+    "item": "minecraft:wolf_armor"
+  }
+}

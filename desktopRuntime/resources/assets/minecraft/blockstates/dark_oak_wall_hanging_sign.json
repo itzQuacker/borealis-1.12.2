@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "dark_oak_planks"
+    },
+    "facing=south": {
+      "model": "dark_oak_planks"
+    },
+    "facing=west": {
+      "model": "dark_oak_planks"
+    },
+    "facing=east": {
+      "model": "dark_oak_planks"
+    }
+  }
+}

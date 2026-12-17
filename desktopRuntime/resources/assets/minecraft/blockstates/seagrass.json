@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "surface=false": {
+      "model": "seagrass"
+    },
+    "surface=true": {
+      "model": "seagrass_surface"
+    }
+  }
+}

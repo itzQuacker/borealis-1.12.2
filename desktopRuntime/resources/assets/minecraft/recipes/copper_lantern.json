@@ -1,0 +1,19 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "NNN",
+    "NTN",
+    "NNN"
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:copper_nugget"
+    },
+    "T": {
+      "item": "minecraft:copper_torch"
+    }
+  },
+  "result": {
+    "item": "minecraft:copper_lantern"
+  }
+}

@@ -1,0 +1,633 @@
+Autofocus processing was blocked because a document already has a focused element.
+ClientMain: [INFO] eaglercraftx is starting...
+ClientMain: [INFO] configuration was successful
+ClientMain: [INFO] initializing eaglercraftx runtime
+[07:38:35+844][main/INFO][EagRuntime]: Version: EagRuntimeX 1.0
+[07:38:35+850][main/INFO][BrowserRuntime]: ES6 Shim Status: Not present
+[07:38:35+859][main/INFO][BrowserRuntime]: Creating main game canvas
+[07:38:35+873][main/INFO][BrowserRuntime]: Note: Detected game is embedded in body, some screens may be resized to window.visualViewport instead for a better mobile experience
+[07:38:35+875][main/INFO][BrowserRuntime]: Endianness: this CPU is little endian
+[07:38:35+887][main/INFO][BrowserRuntime]: Loading keyboard layout data
+[07:38:35+906][main/INFO][BrowserRuntime]: Creating WebGL context
+[07:38:35+921][main/INFO][BrowserRuntime]: OpenGL Version: WebGL 2.0 (OpenGL ES 3.0 Chromium)
+[07:38:35+921][main/INFO][BrowserRuntime]: OpenGL Renderer: ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+[07:38:35+922][main/INFO][BrowserRuntime]: Unlocked the following OpenGL ES extensions:
+[07:38:35+923][main/INFO][BrowserRuntime]:  - EXT_color_buffer_float
+[07:38:35+923][main/INFO][BrowserRuntime]:  - EXT_texture_filter_anisotropic
+[07:38:35+923][main/INFO][BrowserRuntime]:  - OES_texture_float_linear
+[07:38:35+923][main/INFO][BrowserRuntime]:  - WEBGL_debug_renderer_info
+[.WebGL-0x332c00386000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[07:38:36+299][main/INFO][BrowserRuntime]: Downloading: <data: 33631501 chars>
+[07:38:40+219][main/INFO][BrowserRuntime]: Decompressing: <data: 33631501 chars>
+[07:38:41+308][main/INFO][BrowserRuntime]: Loaded 14901 resources from EPKs
+[.WebGL-0x332c00386000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[07:38:41+393][main/INFO][BrowserRuntime]: Initializing filesystem...
+[07:38:41+400][main/INFO][BrowserRuntime]: Initializing sound engine...
+[.WebGL-0x332c00386000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[07:38:41+500][main/INFO][BrowserRuntime]: Platform initialization complete
+[07:38:41+504][main/INFO][EaglercraftGPU]: 16-bit HDR render target support: true
+[07:38:41+505][main/INFO][EaglercraftGPU]: 16-bit HDR linear filter support: true
+[07:38:41+505][main/INFO][EaglercraftGPU]: 32-bit HDR render target support: true
+[07:38:41+505][main/INFO][EaglercraftGPU]: 32-bit HDR linear filter support: true
+[.WebGL-0x332c00386000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+ClientMain: [INFO] launching eaglercraftx main thread
+[07:38:41+698][Client thread/INFO][Minecraft]: Setting user: YeeYee6503
+[07:38:44+232][Client thread/INFO][Minecraft]: EagRuntime Version: EagRuntimeX 1.0
+[07:38:44+237][Client thread/INFO][ShaderSource]: Cleared Cache
+[07:38:44+238][Client thread/INFO][Minecraft]: Reloading ResourceManager: Default
+[07:38:44+816][Client thread/INFO][Minecraft]: Loaded 488 advancements
+[07:38:44+898][Client thread/INFO][Minecraft]: [OptiFine] *** Reloading textures ***
+[07:38:44+899][Client thread/INFO][Minecraft]: [OptiFine] Resource packs: Default
+[07:38:45+031][Client thread/WARN][Minecraft]: File minecraft:sounds/records/ward.ogg does not exist, cannot add it to event minecraft:music_disc.relic
+[07:38:45+033][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/nether/nether1.ogg does not exist, cannot add it to event minecraft:music.nether
+[07:38:45+034][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/nether/nether2.ogg does not exist, cannot add it to event minecraft:music.nether
+[07:38:45+034][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/nether/nether3.ogg does not exist, cannot add it to event minecraft:music.nether
+[07:38:45+035][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/nether/nether4.ogg does not exist, cannot add it to event minecraft:music.nether
+[07:38:45+042][Client thread/WARN][Minecraft]: File minecraft:sounds/records/otherside.ogg does not exist, cannot add it to event minecraft:music_disc.creator
+[07:38:45+043][Client thread/WARN][Minecraft]: File minecraft:sounds/records/cat.ogg does not exist, cannot add it to event minecraft:record.cat
+[07:38:45+045][Client thread/WARN][Minecraft]: File minecraft:sounds/records/11.ogg does not exist, cannot add it to event minecraft:record.11
+[07:38:45+046][Client thread/WARN][Minecraft]: File minecraft:sounds/records/13.ogg does not exist, cannot add it to event minecraft:record.13
+[07:38:45+048][Client thread/WARN][Minecraft]: File minecraft:sounds/records/wait.ogg does not exist, cannot add it to event minecraft:record.wait
+[07:38:45+049][Client thread/WARN][Minecraft]: File minecraft:sounds/records/mellohi.ogg does not exist, cannot add it to event minecraft:record.mellohi
+[07:38:45+055][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/creative/creative1.ogg does not exist, cannot add it to event minecraft:music.creative
+[07:38:45+055][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/creative/creative2.ogg does not exist, cannot add it to event minecraft:music.creative
+[07:38:45+056][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/creative/creative3.ogg does not exist, cannot add it to event minecraft:music.creative
+[07:38:45+057][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/creative/creative4.ogg does not exist, cannot add it to event minecraft:music.creative
+[07:38:45+058][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/creative/creative5.ogg does not exist, cannot add it to event minecraft:music.creative
+[07:38:45+058][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/creative/creative6.ogg does not exist, cannot add it to event minecraft:music.creative
+[07:38:45+060][Client thread/WARN][Minecraft]: File minecraft:sounds/records/11.ogg does not exist, cannot add it to event minecraft:music_disc.5
+[07:38:45+061][Client thread/WARN][Minecraft]: File minecraft:sounds/records/mall.ogg does not exist, cannot add it to event minecraft:record.mall
+[07:38:45+062][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/end/end.ogg does not exist, cannot add it to event minecraft:music.end
+[07:38:45+063][Client thread/WARN][Minecraft]: File minecraft:sounds/records/blocks.ogg does not exist, cannot add it to event minecraft:record.blocks
+[07:38:45+064][Client thread/WARN][Minecraft]: File minecraft:sounds/records/stal.ogg does not exist, cannot add it to event minecraft:record.stal
+[07:38:45+065][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/end/credits.ogg does not exist, cannot add it to event minecraft:music.credits
+[07:38:45+068][Client thread/WARN][Minecraft]: File minecraft:sounds/records/ward.ogg does not exist, cannot add it to event minecraft:record.ward
+[07:38:45+068][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/end/boss.ogg does not exist, cannot add it to event minecraft:music.dragon
+[07:38:45+070][Client thread/WARN][Minecraft]: File minecraft:sounds/records/chirp.ogg does not exist, cannot add it to event minecraft:record.chirp
+[07:38:45+071][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/calm1.ogg does not exist, cannot add it to event minecraft:music.game
+[07:38:45+071][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/calm2.ogg does not exist, cannot add it to event minecraft:music.game
+[07:38:45+072][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/calm3.ogg does not exist, cannot add it to event minecraft:music.game
+[07:38:45+072][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/hal1.ogg does not exist, cannot add it to event minecraft:music.game
+[07:38:45+073][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/hal2.ogg does not exist, cannot add it to event minecraft:music.game
+[07:38:45+075][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/hal3.ogg does not exist, cannot add it to event minecraft:music.game
+[07:38:45+076][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/hal4.ogg does not exist, cannot add it to event minecraft:music.game
+[07:38:45+076][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/nuance1.ogg does not exist, cannot add it to event minecraft:music.game
+[07:38:45+077][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/nuance2.ogg does not exist, cannot add it to event minecraft:music.game
+[07:38:45+077][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/piano1.ogg does not exist, cannot add it to event minecraft:music.game
+[07:38:45+078][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/piano2.ogg does not exist, cannot add it to event minecraft:music.game
+[07:38:45+080][Client thread/WARN][Minecraft]: File minecraft:sounds/music/game/piano3.ogg does not exist, cannot add it to event minecraft:music.game
+[07:38:45+081][Client thread/WARN][Minecraft]: File minecraft:sounds/records/far.ogg does not exist, cannot add it to event minecraft:music_disc.precipice
+[07:38:45+083][Client thread/WARN][Minecraft]: File minecraft:sounds/records/strad.ogg does not exist, cannot add it to event minecraft:record.strad
+[07:38:45+092][Client thread/WARN][Minecraft]: File minecraft:sounds/records/ward.ogg does not exist, cannot add it to event minecraft:music_disc.tears
+[07:38:45+095][Client thread/WARN][Minecraft]: File minecraft:sounds/records/chirp.ogg does not exist, cannot add it to event minecraft:music_disc.lava_chicken
+[07:38:45+096][Client thread/WARN][Minecraft]: File minecraft:sounds/music/menu/menu2.ogg does not exist, cannot add it to event minecraft:music.menu
+[07:38:45+097][Client thread/WARN][Minecraft]: File minecraft:sounds/music/menu/menu3.ogg does not exist, cannot add it to event minecraft:music.menu
+[07:38:45+098][Client thread/WARN][Minecraft]: File minecraft:sounds/music/menu/menu4.ogg does not exist, cannot add it to event minecraft:music.menu
+[07:38:45+099][Client thread/WARN][Minecraft]: File minecraft:sounds/records/blocks.ogg does not exist, cannot add it to event minecraft:music_disc.creator_music_box
+[07:38:45+102][Client thread/WARN][Minecraft]: File minecraft:sounds/records/far.ogg does not exist, cannot add it to event minecraft:record.far
+[07:38:48+191][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:48+196][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:48+196][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:48+197][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:48+197][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:48+197][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:48+198][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:48+198][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:48+198][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:48+199][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:48+199][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:48+200][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:48+236][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #side in minecraft:block/mangrove_roots
+[07:38:48+268][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #texture in minecraft:block/powder_snow
+[07:38:48+322][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #top in minecraft:block/chiseled_bookshelf
+[07:38:48+322][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #top in minecraft:block/chiseled_bookshelf
+[07:38:48+323][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #top in minecraft:block/chiseled_bookshelf
+[07:38:48+323][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #top in minecraft:block/chiseled_bookshelf
+[07:38:48+339][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+340][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+340][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+340][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+340][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+341][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+341][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+343][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #top in minecraft:bc_modern/block/chiseled_bookshelf_inventory
+[07:38:48+344][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+345][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+346][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+346][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+347][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+348][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+348][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+350][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+350][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+350][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+351][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+351][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+351][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+351][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+354][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+355][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+355][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+356][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+356][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+356][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+358][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+358][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+359][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+359][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+359][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+360][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+361][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+361][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+365][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+366][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+366][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+366][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+367][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+368][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+368][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+370][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+370][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+370][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+371][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+371][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+371][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+371][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+377][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:bc_modern/block/crafter
+[07:38:48+379][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+379][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+379][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+380][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+380][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+380][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+380][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+386][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #side in minecraft:bc_modern/block/mangrove_roots
+[07:38:48+388][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+388][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+388][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+389][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+389][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+389][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+390][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+394][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+395][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+395][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+395][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+395][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+396][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+396][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+397][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+397][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+398][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+398][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+398][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+399][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+399][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+403][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+403][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+403][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+403][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+404][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+404][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+404][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+406][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+407][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+408][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+409][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+410][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+410][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+410][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+411][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+412][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+412][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+412][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+413][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+413][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+413][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+414][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+415][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+415][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+416][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+416][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+416][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+416][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+417][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+417][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+417][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+418][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+418][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+418][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+419][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+420][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+421][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+421][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+421][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+422][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+422][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+423][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:48+427][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #spyglass in minecraft:bc_modern/item/spyglass_in_hand
+[07:38:48+444][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #side in minecraft:block/mangrove_roots
+[07:38:48+446][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #top in minecraft:block/chiseled_bookshelf_inventory
+[07:38:48+448][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:50+561][Client thread/ERROR][Minecraft]: Using missing texture, unable to load minecraft:textures/bc_modern/missingno.png
+[07:38:50+562][Client thread/ERROR][Minecraft]: Exception Thrown: java.io.FileNotFoundException: minecraft:textures/bc_modern/missingno.png
+[07:38:50+564][Client thread/INFO][TeaVMRuntimeDeobfuscator]: Loading deobfuscation data, please wait...
+[07:38:50+822][Client thread/INFO][TeaVMRuntimeDeobfuscator]: Indexed 6383 class names and 41761 function names after 258ms
+[07:38:50+823][Client thread/ERROR][Minecraft]:     at Error
+[07:38:50+824][Client thread/ERROR][Minecraft]:     at $rt_exception (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:43:159)
+[07:38:50+824][Client thread/ERROR][Minecraft]:     at $rt_throw (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:42:218)
+[07:38:50+824][Client thread/ERROR][Minecraft]:     at net.minecraft.client.resources.SimpleReloadableResourceManager.getResource() (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:27514:39)
+[07:38:50+825][Client thread/ERROR][Minecraft]:     at net.minecraft.client.renderer.texture.TextureMap.loadTextureAtlas() (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:27906:113)
+[07:38:50+825][Client thread/ERROR][Minecraft]:     at net.minecraft.client.renderer.texture.TextureMap.loadSprites() (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:27899:114)
+[07:38:50+825][Client thread/ERROR][Minecraft]:     at net.minecraft.client.renderer.block.model.ModelBakery.loadSprites() (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:45474:267)
+[07:38:50+825][Client thread/ERROR][Minecraft]:     at net.minecraft.client.renderer.block.model.ModelManager.onResourceManagerReload() (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:27959:394)
+[07:38:50+825][Client thread/ERROR][Minecraft]:     at net.minecraft.client.renderer.block.model.ModelManager.A2 (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:58:95)
+[07:38:50+825][Client thread/ERROR][Minecraft]:     at net.minecraft.client.resources.SimpleReloadableResourceManager.registerReloadListener() (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:27522:185)
+[07:38:50+826][Client thread/ERROR][Minecraft]:     at net.minecraft.client.Minecraft.startGame() (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:1454:97)
+JavaError: minecraft:textures/bc_modern/missingno.png
+    at $rt_exception (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:43:159)
+    at $rt_throw (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:42:218)
+    at F6N (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:27514:39)
+    at EaO (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:27906:113)
+    at ERV (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:27899:114)
+    at F_e (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:45474:267)
+    at EX$ (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:27959:394)
+    at CiT.A2 (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:58:95)
+    at C4I (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:27522:185)
+    at G5E (file:///home/user/eaglercraft-client/dist/Borealis_1.12.2_Offline.html:1454:97)
+[07:38:54+684][Client thread/INFO][Minecraft]: Created: 2048x1024 textures-atlas
+[07:38:55+348][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #texture in minecraft:block/powder_snow
+[07:38:55+365][Client thread/WARN][Minecraft]: Missing elements for: minecraft:light#level=0
+[07:38:55+366][Client thread/WARN][Minecraft]: No weighted models for: minecraft:light#level=0
+[07:38:55+366][Client thread/WARN][Minecraft]: Missing elements for: minecraft:light#level=1
+[07:38:55+366][Client thread/WARN][Minecraft]: No weighted models for: minecraft:light#level=1
+[07:38:55+366][Client thread/WARN][Minecraft]: Missing elements for: minecraft:light#level=2
+[07:38:55+367][Client thread/WARN][Minecraft]: No weighted models for: minecraft:light#level=2
+[07:38:55+367][Client thread/WARN][Minecraft]: Missing elements for: minecraft:light#level=3
+[07:38:55+367][Client thread/WARN][Minecraft]: No weighted models for: minecraft:light#level=3
+[07:38:55+367][Client thread/WARN][Minecraft]: Missing elements for: minecraft:light#level=4
+[07:38:55+367][Client thread/WARN][Minecraft]: No weighted models for: minecraft:light#level=4
+[07:38:55+367][Client thread/WARN][Minecraft]: Missing elements for: minecraft:light#level=5
+[07:38:55+367][Client thread/WARN][Minecraft]: No weighted models for: minecraft:light#level=5
+[07:38:55+367][Client thread/WARN][Minecraft]: Missing elements for: minecraft:light#level=6
+[07:38:55+367][Client thread/WARN][Minecraft]: No weighted models for: minecraft:light#level=6
+[07:38:55+368][Client thread/WARN][Minecraft]: Missing elements for: minecraft:light#level=7
+[07:38:55+368][Client thread/WARN][Minecraft]: No weighted models for: minecraft:light#level=7
+[07:38:55+368][Client thread/WARN][Minecraft]: Missing elements for: minecraft:light#level=8
+[07:38:55+368][Client thread/WARN][Minecraft]: No weighted models for: minecraft:light#level=8
+[07:38:55+368][Client thread/WARN][Minecraft]: Missing elements for: minecraft:light#level=9
+[07:38:55+368][Client thread/WARN][Minecraft]: No weighted models for: minecraft:light#level=9
+[07:38:55+368][Client thread/WARN][Minecraft]: Missing elements for: minecraft:light#level=10
+[07:38:55+369][Client thread/WARN][Minecraft]: No weighted models for: minecraft:light#level=10
+[07:38:55+369][Client thread/WARN][Minecraft]: Missing elements for: minecraft:light#level=11
+[07:38:55+369][Client thread/WARN][Minecraft]: No weighted models for: minecraft:light#level=11
+[07:38:55+369][Client thread/WARN][Minecraft]: Missing elements for: minecraft:light#level=12
+[07:38:55+369][Client thread/WARN][Minecraft]: No weighted models for: minecraft:light#level=12
+[07:38:55+369][Client thread/WARN][Minecraft]: Missing elements for: minecraft:light#level=13
+[07:38:55+369][Client thread/WARN][Minecraft]: No weighted models for: minecraft:light#level=13
+[07:38:55+370][Client thread/WARN][Minecraft]: Missing elements for: minecraft:light#level=14
+[07:38:55+370][Client thread/WARN][Minecraft]: No weighted models for: minecraft:light#level=14
+[07:38:55+370][Client thread/WARN][Minecraft]: Missing elements for: minecraft:light#level=15
+[07:38:55+370][Client thread/WARN][Minecraft]: No weighted models for: minecraft:light#level=15
+[07:38:55+380][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #side in minecraft:block/mangrove_roots
+[07:38:55+450][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:55+451][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:55+451][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:55+451][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:55+451][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:55+452][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:55+452][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:55+452][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:55+452][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:55+453][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:55+453][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:55+453][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:55+482][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_chest#facing=north
+[07:38:55+482][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_chest#facing=north
+[07:38:55+482][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_chest#facing=south
+[07:38:55+482][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_chest#facing=south
+[07:38:55+483][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_chest#facing=west
+[07:38:55+483][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_chest#facing=west
+[07:38:55+483][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_chest#facing=east
+[07:38:55+483][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_chest#facing=east
+[07:38:55+483][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_chest#facing=north
+[07:38:55+483][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_chest#facing=north
+[07:38:55+483][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_chest#facing=south
+[07:38:55+483][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_chest#facing=south
+[07:38:55+484][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_chest#facing=west
+[07:38:55+484][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_chest#facing=west
+[07:38:55+484][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_chest#facing=east
+[07:38:55+484][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_chest#facing=east
+[07:38:55+484][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_chest#facing=north
+[07:38:55+484][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_chest#facing=north
+[07:38:55+484][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_chest#facing=south
+[07:38:55+485][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_chest#facing=south
+[07:38:55+485][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_chest#facing=west
+[07:38:55+485][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_chest#facing=west
+[07:38:55+485][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_chest#facing=east
+[07:38:55+485][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_chest#facing=east
+[07:38:55+485][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_chest#facing=north
+[07:38:55+486][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_chest#facing=north
+[07:38:55+486][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_chest#facing=south
+[07:38:55+486][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_chest#facing=south
+[07:38:55+486][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_chest#facing=west
+[07:38:55+486][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_chest#facing=west
+[07:38:55+486][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_chest#facing=east
+[07:38:55+486][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_chest#facing=east
+[07:38:55+487][Client thread/WARN][Minecraft]: Missing elements for: minecraft:waxed_copper_chest#facing=north
+[07:38:55+487][Client thread/WARN][Minecraft]: No weighted models for: minecraft:waxed_copper_chest#facing=north
+[07:38:55+487][Client thread/WARN][Minecraft]: Missing elements for: minecraft:waxed_copper_chest#facing=south
+[07:38:55+487][Client thread/WARN][Minecraft]: No weighted models for: minecraft:waxed_copper_chest#facing=south
+[07:38:55+487][Client thread/WARN][Minecraft]: Missing elements for: minecraft:waxed_copper_chest#facing=west
+[07:38:55+488][Client thread/WARN][Minecraft]: No weighted models for: minecraft:waxed_copper_chest#facing=west
+[07:38:55+488][Client thread/WARN][Minecraft]: Missing elements for: minecraft:waxed_copper_chest#facing=east
+[07:38:55+488][Client thread/WARN][Minecraft]: No weighted models for: minecraft:waxed_copper_chest#facing=east
+[07:38:55+488][Client thread/WARN][Minecraft]: Missing elements for: minecraft:waxed_exposed_copper_chest#facing=north
+[07:38:55+488][Client thread/WARN][Minecraft]: No weighted models for: minecraft:waxed_exposed_copper_chest#facing=north
+[07:38:55+488][Client thread/WARN][Minecraft]: Missing elements for: minecraft:waxed_exposed_copper_chest#facing=south
+[07:38:55+488][Client thread/WARN][Minecraft]: No weighted models for: minecraft:waxed_exposed_copper_chest#facing=south
+[07:38:55+488][Client thread/WARN][Minecraft]: Missing elements for: minecraft:waxed_exposed_copper_chest#facing=west
+[07:38:55+489][Client thread/WARN][Minecraft]: No weighted models for: minecraft:waxed_exposed_copper_chest#facing=west
+[07:38:55+489][Client thread/WARN][Minecraft]: Missing elements for: minecraft:waxed_exposed_copper_chest#facing=east
+[07:38:55+489][Client thread/WARN][Minecraft]: No weighted models for: minecraft:waxed_exposed_copper_chest#facing=east
+[07:38:55+489][Client thread/WARN][Minecraft]: Missing elements for: minecraft:waxed_weathered_copper_chest#facing=north
+[07:38:55+489][Client thread/WARN][Minecraft]: No weighted models for: minecraft:waxed_weathered_copper_chest#facing=north
+[07:38:55+489][Client thread/WARN][Minecraft]: Missing elements for: minecraft:waxed_weathered_copper_chest#facing=south
+[07:38:55+489][Client thread/WARN][Minecraft]: No weighted models for: minecraft:waxed_weathered_copper_chest#facing=south
+[07:38:55+489][Client thread/WARN][Minecraft]: Missing elements for: minecraft:waxed_weathered_copper_chest#facing=west
+[07:38:55+490][Client thread/WARN][Minecraft]: No weighted models for: minecraft:waxed_weathered_copper_chest#facing=west
+[07:38:55+490][Client thread/WARN][Minecraft]: Missing elements for: minecraft:waxed_weathered_copper_chest#facing=east
+[07:38:55+490][Client thread/WARN][Minecraft]: No weighted models for: minecraft:waxed_weathered_copper_chest#facing=east
+[07:38:55+490][Client thread/WARN][Minecraft]: Missing elements for: minecraft:waxed_oxidized_copper_chest#facing=north
+[07:38:55+490][Client thread/WARN][Minecraft]: No weighted models for: minecraft:waxed_oxidized_copper_chest#facing=north
+[07:38:55+490][Client thread/WARN][Minecraft]: Missing elements for: minecraft:waxed_oxidized_copper_chest#facing=south
+[07:38:55+490][Client thread/WARN][Minecraft]: No weighted models for: minecraft:waxed_oxidized_copper_chest#facing=south
+[07:38:55+491][Client thread/WARN][Minecraft]: Missing elements for: minecraft:waxed_oxidized_copper_chest#facing=west
+[07:38:55+491][Client thread/WARN][Minecraft]: No weighted models for: minecraft:waxed_oxidized_copper_chest#facing=west
+[07:38:55+491][Client thread/WARN][Minecraft]: Missing elements for: minecraft:waxed_oxidized_copper_chest#facing=east
+[07:38:55+491][Client thread/WARN][Minecraft]: No weighted models for: minecraft:waxed_oxidized_copper_chest#facing=east
+[07:38:55+496][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_golem_statue#facing=north,pose=0
+[07:38:55+497][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_golem_statue#facing=north,pose=0
+[07:38:55+497][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_golem_statue#facing=north,pose=1
+[07:38:55+497][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_golem_statue#facing=north,pose=1
+[07:38:55+498][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_golem_statue#facing=north,pose=2
+[07:38:55+498][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_golem_statue#facing=north,pose=2
+[07:38:55+498][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_golem_statue#facing=north,pose=3
+[07:38:55+498][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_golem_statue#facing=north,pose=3
+[07:38:55+498][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_golem_statue#facing=south,pose=0
+[07:38:55+499][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_golem_statue#facing=south,pose=0
+[07:38:55+499][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_golem_statue#facing=south,pose=1
+[07:38:55+499][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_golem_statue#facing=south,pose=1
+[07:38:55+499][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_golem_statue#facing=south,pose=2
+[07:38:55+499][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_golem_statue#facing=south,pose=2
+[07:38:55+499][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_golem_statue#facing=south,pose=3
+[07:38:55+499][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_golem_statue#facing=south,pose=3
+[07:38:55+499][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_golem_statue#facing=west,pose=0
+[07:38:55+499][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_golem_statue#facing=west,pose=0
+[07:38:55+500][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_golem_statue#facing=west,pose=1
+[07:38:55+500][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_golem_statue#facing=west,pose=1
+[07:38:55+500][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_golem_statue#facing=west,pose=2
+[07:38:55+500][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_golem_statue#facing=west,pose=2
+[07:38:55+500][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_golem_statue#facing=west,pose=3
+[07:38:55+500][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_golem_statue#facing=west,pose=3
+[07:38:55+500][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_golem_statue#facing=east,pose=0
+[07:38:55+500][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_golem_statue#facing=east,pose=0
+[07:38:55+500][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_golem_statue#facing=east,pose=1
+[07:38:55+500][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_golem_statue#facing=east,pose=1
+[07:38:55+501][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_golem_statue#facing=east,pose=2
+[07:38:55+501][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_golem_statue#facing=east,pose=2
+[07:38:55+501][Client thread/WARN][Minecraft]: Missing elements for: minecraft:copper_golem_statue#facing=east,pose=3
+[07:38:55+501][Client thread/WARN][Minecraft]: No weighted models for: minecraft:copper_golem_statue#facing=east,pose=3
+[07:38:55+501][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_golem_statue#facing=north,pose=0
+[07:38:55+501][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_golem_statue#facing=north,pose=0
+[07:38:55+501][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_golem_statue#facing=north,pose=1
+[07:38:55+501][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_golem_statue#facing=north,pose=1
+[07:38:55+502][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_golem_statue#facing=north,pose=2
+[07:38:55+502][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_golem_statue#facing=north,pose=2
+[07:38:55+502][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_golem_statue#facing=north,pose=3
+[07:38:55+502][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_golem_statue#facing=north,pose=3
+[07:38:55+502][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_golem_statue#facing=south,pose=0
+[07:38:55+502][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_golem_statue#facing=south,pose=0
+[07:38:55+502][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_golem_statue#facing=south,pose=1
+[07:38:55+502][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_golem_statue#facing=south,pose=1
+[07:38:55+503][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_golem_statue#facing=south,pose=2
+[07:38:55+503][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_golem_statue#facing=south,pose=2
+[07:38:55+503][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_golem_statue#facing=south,pose=3
+[07:38:55+503][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_golem_statue#facing=south,pose=3
+[07:38:55+503][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_golem_statue#facing=west,pose=0
+[07:38:55+503][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_golem_statue#facing=west,pose=0
+[07:38:55+503][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_golem_statue#facing=west,pose=1
+[07:38:55+503][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_golem_statue#facing=west,pose=1
+[07:38:55+504][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_golem_statue#facing=west,pose=2
+[07:38:55+504][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_golem_statue#facing=west,pose=2
+[07:38:55+504][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_golem_statue#facing=west,pose=3
+[07:38:55+505][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_golem_statue#facing=west,pose=3
+[07:38:55+505][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_golem_statue#facing=east,pose=0
+[07:38:55+505][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_golem_statue#facing=east,pose=0
+[07:38:55+505][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_golem_statue#facing=east,pose=1
+[07:38:55+505][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_golem_statue#facing=east,pose=1
+[07:38:55+505][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_golem_statue#facing=east,pose=2
+[07:38:55+505][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_golem_statue#facing=east,pose=2
+[07:38:55+506][Client thread/WARN][Minecraft]: Missing elements for: minecraft:exposed_copper_golem_statue#facing=east,pose=3
+[07:38:55+507][Client thread/WARN][Minecraft]: No weighted models for: minecraft:exposed_copper_golem_statue#facing=east,pose=3
+[07:38:55+507][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_golem_statue#facing=north,pose=0
+[07:38:55+507][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_golem_statue#facing=north,pose=0
+[07:38:55+508][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_golem_statue#facing=north,pose=1
+[07:38:55+508][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_golem_statue#facing=north,pose=1
+[07:38:55+508][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_golem_statue#facing=north,pose=2
+[07:38:55+508][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_golem_statue#facing=north,pose=2
+[07:38:55+508][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_golem_statue#facing=north,pose=3
+[07:38:55+508][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_golem_statue#facing=north,pose=3
+[07:38:55+508][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_golem_statue#facing=south,pose=0
+[07:38:55+508][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_golem_statue#facing=south,pose=0
+[07:38:55+508][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_golem_statue#facing=south,pose=1
+[07:38:55+508][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_golem_statue#facing=south,pose=1
+[07:38:55+508][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_golem_statue#facing=south,pose=2
+[07:38:55+509][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_golem_statue#facing=south,pose=2
+[07:38:55+509][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_golem_statue#facing=south,pose=3
+[07:38:55+509][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_golem_statue#facing=south,pose=3
+[07:38:55+509][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_golem_statue#facing=west,pose=0
+[07:38:55+509][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_golem_statue#facing=west,pose=0
+[07:38:55+509][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_golem_statue#facing=west,pose=1
+[07:38:55+510][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_golem_statue#facing=west,pose=1
+[07:38:55+510][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_golem_statue#facing=west,pose=2
+[07:38:55+510][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_golem_statue#facing=west,pose=2
+[07:38:55+510][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_golem_statue#facing=west,pose=3
+[07:38:55+510][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_golem_statue#facing=west,pose=3
+[07:38:55+510][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_golem_statue#facing=east,pose=0
+[07:38:55+510][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_golem_statue#facing=east,pose=0
+[07:38:55+510][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_golem_statue#facing=east,pose=1
+[07:38:55+511][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_golem_statue#facing=east,pose=1
+[07:38:55+511][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_golem_statue#facing=east,pose=2
+[07:38:55+511][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_golem_statue#facing=east,pose=2
+[07:38:55+511][Client thread/WARN][Minecraft]: Missing elements for: minecraft:weathered_copper_golem_statue#facing=east,pose=3
+[07:38:55+511][Client thread/WARN][Minecraft]: No weighted models for: minecraft:weathered_copper_golem_statue#facing=east,pose=3
+[07:38:55+511][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_golem_statue#facing=north,pose=0
+[07:38:55+511][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_golem_statue#facing=north,pose=0
+[07:38:55+511][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_golem_statue#facing=north,pose=1
+[07:38:55+511][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_golem_statue#facing=north,pose=1
+[07:38:55+512][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_golem_statue#facing=north,pose=2
+[07:38:55+512][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_golem_statue#facing=north,pose=2
+[07:38:55+512][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_golem_statue#facing=north,pose=3
+[07:38:55+512][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_golem_statue#facing=north,pose=3
+[07:38:55+512][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_golem_statue#facing=south,pose=0
+[07:38:55+512][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_golem_statue#facing=south,pose=0
+[07:38:55+512][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_golem_statue#facing=south,pose=1
+[07:38:55+512][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_golem_statue#facing=south,pose=1
+[07:38:55+512][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_golem_statue#facing=south,pose=2
+[07:38:55+512][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_golem_statue#facing=south,pose=2
+[07:38:55+513][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_golem_statue#facing=south,pose=3
+[07:38:55+513][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_golem_statue#facing=south,pose=3
+[07:38:55+513][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_golem_statue#facing=west,pose=0
+[07:38:55+513][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_golem_statue#facing=west,pose=0
+[07:38:55+513][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_golem_statue#facing=west,pose=1
+[07:38:55+513][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_golem_statue#facing=west,pose=1
+[07:38:55+513][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_golem_statue#facing=west,pose=2
+[07:38:55+513][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_golem_statue#facing=west,pose=2
+[07:38:55+514][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_golem_statue#facing=west,pose=3
+[07:38:55+514][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_golem_statue#facing=west,pose=3
+[07:38:55+514][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_golem_statue#facing=east,pose=0
+[07:38:55+514][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_golem_statue#facing=east,pose=0
+[07:38:55+514][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_golem_statue#facing=east,pose=1
+[07:38:55+514][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_golem_statue#facing=east,pose=1
+[07:38:55+514][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_golem_statue#facing=east,pose=2
+[07:38:55+514][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_golem_statue#facing=east,pose=2
+[07:38:55+515][Client thread/WARN][Minecraft]: Missing elements for: minecraft:oxidized_copper_golem_statue#facing=east,pose=3
+[07:38:55+515][Client thread/WARN][Minecraft]: No weighted models for: minecraft:oxidized_copper_golem_statue#facing=east,pose=3
+[07:38:55+538][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #top in minecraft:block/chiseled_bookshelf
+[07:38:55+539][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #top in minecraft:block/chiseled_bookshelf
+[07:38:55+539][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #top in minecraft:block/chiseled_bookshelf
+[07:38:55+540][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #top in minecraft:block/chiseled_bookshelf
+[07:38:55+603][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+603][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+604][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+604][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+604][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+605][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+605][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+613][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #top in minecraft:bc_modern/block/chiseled_bookshelf_inventory
+[07:38:55+619][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+619][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+619][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+620][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+620][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+620][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+620][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+621][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+621][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+622][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+622][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+622][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+622][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+622][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+634][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+634][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+634][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+635][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+635][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+635][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+635][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+637][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+637][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+638][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+638][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+638][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+638][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+638][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+671][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+671][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+671][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+672][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+672][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+672][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+673][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+682][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+683][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+683][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+683][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+683][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+684][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+684][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+700][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:bc_modern/block/crafter
+[07:38:55+708][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+709][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+709][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+710][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+710][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+710][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+711][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+738][Client thread/WARN][Minecraft]: Missing elements for: minecraft:item/bc_modern/air
+[07:38:55+743][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #side in minecraft:bc_modern/block/mangrove_roots
+[07:38:55+747][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+748][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+748][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+748][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+749][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+749][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+749][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+771][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+772][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+772][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+773][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+773][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+773][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+773][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+776][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+776][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+777][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+777][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+777][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+777][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+777][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+796][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+796][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+797][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+797][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+797][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+797][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+797][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+805][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+806][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+806][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+806][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+806][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+807][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+807][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+820][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+820][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+821][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+821][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+821][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+821][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+822][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+834][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+835][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+835][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+835][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+835][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+835][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+836][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+837][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+837][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+838][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+838][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+838][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+838][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+839][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+839][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+840][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+840][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+840][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+840][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+840][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+841][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #all in minecraft:block/cube_all
+[07:38:55+852][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #spyglass in minecraft:bc_modern/item/spyglass_in_hand
+[07:38:55+948][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #side in minecraft:block/mangrove_roots
+[07:38:55+965][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #top in minecraft:block/chiseled_bookshelf_inventory
+[07:38:55+976][Client thread/WARN][Minecraft]: Unable to resolve texture due to upward reference: #north in minecraft:block/crafter
+[07:38:56+865][Client thread/INFO][STDOUT]: [Borealis] v1.27.9 initialised with 121 modules
+Failed to load resource: net::ERR_PROXY_CONNECTION_FAILED
+Failed to load resource: net::ERR_PROXY_CONNECTION_FAILED
+[07:38:59+730][Client thread/INFO][Minecraft]: Borealis: vsync was holding the game at 14 FPS, switched off
+Failed to load resource: net::ERR_PROXY_CONNECTION_FAILED
+Failed to load resource: net::ERR_PROXY_CONNECTION_FAILED

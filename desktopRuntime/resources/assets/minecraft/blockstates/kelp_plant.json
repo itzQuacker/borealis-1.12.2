@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "surface=false": {
+      "model": "kelp_plant"
+    },
+    "surface=true": {
+      "model": "kelp_plant_surface"
+    }
+  }
+}

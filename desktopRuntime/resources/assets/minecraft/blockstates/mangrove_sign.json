@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "rotation=0": {
+      "model": "mangrove_planks"
+    },
+    "rotation=1": {
+      "model": "mangrove_planks"
+    },
+    "rotation=10": {
+      "model": "mangrove_planks"
+    },
+    "rotation=11": {
+      "model": "mangrove_planks"
+    },
+    "rotation=12": {
+      "model": "mangrove_planks"
+    },
+    "rotation=13": {
+      "model": "mangrove_planks"
+    },
+    "rotation=14": {
+      "model": "mangrove_planks"
+    },
+    "rotation=15": {
+      "model": "mangrove_planks"
+    },
+    "rotation=2": {
+      "model": "mangrove_planks"
+    },
+    "rotation=3": {
+      "model": "mangrove_planks"
+    },
+    "rotation=4": {
+      "model": "mangrove_planks"
+    },
+    "rotation=5": {
+      "model": "mangrove_planks"
+    },
+    "rotation=6": {
+      "model": "mangrove_planks"
+    },
+    "rotation=7": {
+      "model": "mangrove_planks"
+    },
+    "rotation=8": {
+      "model": "mangrove_planks"
+    },
+    "rotation=9": {
+      "model": "mangrove_planks"
+    }
+  }
+}

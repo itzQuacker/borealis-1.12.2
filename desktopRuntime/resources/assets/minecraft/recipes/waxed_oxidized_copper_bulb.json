@@ -1,0 +1,23 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    " C ",
+    "CBC",
+    " R "
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:waxed_oxidized_copper"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "minecraft:waxed_oxidized_copper_bulb",
+    "count": 4
+  }
+}

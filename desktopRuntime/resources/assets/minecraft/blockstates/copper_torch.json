@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "copper_torch"
+    },
+    "facing=east": {
+      "model": "copper_wall_torch"
+    },
+    "facing=south": {
+      "model": "copper_wall_torch",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "copper_wall_torch",
+      "y": 180
+    },
+    "facing=north": {
+      "model": "copper_wall_torch",
+      "y": 270
+    }
+  }
+}

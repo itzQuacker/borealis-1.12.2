@@ -1,0 +1,12 @@
+{
+  "type": "crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:breeze_rod"
+    }
+  ],
+  "result": {
+    "item": "minecraft:wind_charge",
+    "count": 4
+  }
+}

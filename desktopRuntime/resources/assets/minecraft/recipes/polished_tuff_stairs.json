@@ -1,0 +1,17 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:polished_tuff"
+    }
+  },
+  "result": {
+    "item": "minecraft:polished_tuff_stairs",
+    "count": 4
+  }
+}

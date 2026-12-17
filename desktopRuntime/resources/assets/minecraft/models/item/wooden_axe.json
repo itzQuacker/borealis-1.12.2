@@ -1,0 +1,20 @@
+{
+    "parent": "item/handheld",
+    "textures": {
+        "layer0": "items/wood_axe"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "bc_netherite": 1
+            },
+            "model": "item/bc_netherite_axe"
+        },
+        {
+            "predicate": {
+                "bc_mace": 1
+            },
+            "model": "item/bc_mace"
+        }
+    ]
+}

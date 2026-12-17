@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "deepslate_redstone_ore"
+    },
+    "lit=true": {
+      "model": "deepslate_redstone_ore"
+    }
+  }
+}

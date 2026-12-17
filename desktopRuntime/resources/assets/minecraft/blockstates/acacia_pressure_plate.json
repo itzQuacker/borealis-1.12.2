@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "acacia_pressure_plate_up"
+    },
+    "powered=true": {
+      "model": "acacia_pressure_plate_down"
+    }
+  }
+}

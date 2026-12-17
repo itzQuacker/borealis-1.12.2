@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "acacia_planks"
+    },
+    "facing=south": {
+      "model": "acacia_planks"
+    },
+    "facing=west": {
+      "model": "acacia_planks"
+    },
+    "facing=east": {
+      "model": "acacia_planks"
+    }
+  }
+}

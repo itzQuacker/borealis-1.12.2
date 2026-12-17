@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "half=upper,surface=false": {
+      "model": "tall_seagrass_top"
+    },
+    "half=upper,surface=true": {
+      "model": "tall_seagrass_top_surface"
+    },
+    "half=lower,surface=false": {
+      "model": "tall_seagrass_bottom"
+    },
+    "half=lower,surface=true": {
+      "model": "tall_seagrass_bottom_surface"
+    }
+  }
+}

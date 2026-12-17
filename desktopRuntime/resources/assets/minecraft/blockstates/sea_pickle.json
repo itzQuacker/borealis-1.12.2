@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "pickles=1,surface=false,waterlogged=true": {
+      "model": "sea_pickle"
+    },
+    "pickles=1,surface=false,waterlogged=false": {
+      "model": "dead_sea_pickle"
+    },
+    "pickles=1,surface=true,waterlogged=true": {
+      "model": "sea_pickle_surface"
+    },
+    "pickles=1,surface=true,waterlogged=false": {
+      "model": "dead_sea_pickle"
+    },
+    "pickles=2,surface=false,waterlogged=true": {
+      "model": "two_sea_pickles"
+    },
+    "pickles=2,surface=false,waterlogged=false": {
+      "model": "two_dead_sea_pickles"
+    },
+    "pickles=2,surface=true,waterlogged=true": {
+      "model": "two_sea_pickles_surface"
+    },
+    "pickles=2,surface=true,waterlogged=false": {
+      "model": "two_dead_sea_pickles"
+    },
+    "pickles=3,surface=false,waterlogged=true": {
+      "model": "three_sea_pickles"
+    },
+    "pickles=3,surface=false,waterlogged=false": {
+      "model": "three_dead_sea_pickles"
+    },
+    "pickles=3,surface=true,waterlogged=true": {
+      "model": "three_sea_pickles_surface"
+    },
+    "pickles=3,surface=true,waterlogged=false": {
+      "model": "three_dead_sea_pickles"
+    },
+    "pickles=4,surface=false,waterlogged=true": {
+      "model": "four_sea_pickles"
+    },
+    "pickles=4,surface=false,waterlogged=false": {
+      "model": "four_dead_sea_pickles"
+    },
+    "pickles=4,surface=true,waterlogged=true": {
+      "model": "four_sea_pickles_surface"
+    },
+    "pickles=4,surface=true,waterlogged=false": {
+      "model": "four_dead_sea_pickles"
+    }
+  }
+}

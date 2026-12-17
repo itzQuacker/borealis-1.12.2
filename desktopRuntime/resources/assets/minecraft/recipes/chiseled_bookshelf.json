@@ -1,0 +1,21 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "###",
+    "XXX",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:planks",
+      "data": 32767
+    },
+    "X": {
+      "item": "minecraft:wooden_slab",
+      "data": 32767
+    }
+  },
+  "result": {
+    "item": "minecraft:chiseled_bookshelf"
+  }
+}

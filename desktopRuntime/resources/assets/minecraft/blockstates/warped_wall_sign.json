@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "warped_planks"
+    },
+    "facing=north": {
+      "model": "warped_planks"
+    },
+    "facing=south": {
+      "model": "warped_planks"
+    },
+    "facing=west": {
+      "model": "warped_planks"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+    "parent": "item/handheld",
+    "textures": {
+        "layer0": "items/iron_sword"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "bc_netherite": 1
+            },
+            "model": "item/bc_netherite_sword"
+        }
+    ]
+}

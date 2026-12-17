@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "rotation=0": {
+      "model": "cherry_planks"
+    },
+    "rotation=1": {
+      "model": "cherry_planks"
+    },
+    "rotation=2": {
+      "model": "cherry_planks"
+    },
+    "rotation=3": {
+      "model": "cherry_planks"
+    },
+    "rotation=4": {
+      "model": "cherry_planks"
+    },
+    "rotation=5": {
+      "model": "cherry_planks"
+    },
+    "rotation=6": {
+      "model": "cherry_planks"
+    },
+    "rotation=7": {
+      "model": "cherry_planks"
+    },
+    "rotation=8": {
+      "model": "cherry_planks"
+    },
+    "rotation=9": {
+      "model": "cherry_planks"
+    },
+    "rotation=10": {
+      "model": "cherry_planks"
+    },
+    "rotation=11": {
+      "model": "cherry_planks"
+    },
+    "rotation=12": {
+      "model": "cherry_planks"
+    },
+    "rotation=13": {
+      "model": "cherry_planks"
+    },
+    "rotation=14": {
+      "model": "cherry_planks"
+    },
+    "rotation=15": {
+      "model": "cherry_planks"
+    }
+  }
+}

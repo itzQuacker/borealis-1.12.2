@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "rotation=0": {
+      "model": "pale_oak_planks"
+    },
+    "rotation=1": {
+      "model": "pale_oak_planks"
+    },
+    "rotation=2": {
+      "model": "pale_oak_planks"
+    },
+    "rotation=3": {
+      "model": "pale_oak_planks"
+    },
+    "rotation=4": {
+      "model": "pale_oak_planks"
+    },
+    "rotation=5": {
+      "model": "pale_oak_planks"
+    },
+    "rotation=6": {
+      "model": "pale_oak_planks"
+    },
+    "rotation=7": {
+      "model": "pale_oak_planks"
+    },
+    "rotation=8": {
+      "model": "pale_oak_planks"
+    },
+    "rotation=9": {
+      "model": "pale_oak_planks"
+    },
+    "rotation=10": {
+      "model": "pale_oak_planks"
+    },
+    "rotation=11": {
+      "model": "pale_oak_planks"
+    },
+    "rotation=12": {
+      "model": "pale_oak_planks"
+    },
+    "rotation=13": {
+      "model": "pale_oak_planks"
+    },
+    "rotation=14": {
+      "model": "pale_oak_planks"
+    },
+    "rotation=15": {
+      "model": "pale_oak_planks"
+    }
+  }
+}

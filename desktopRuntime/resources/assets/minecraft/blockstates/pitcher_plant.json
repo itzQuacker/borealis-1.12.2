@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "upper=false": {
+      "model": "pitcher_plant_bottom"
+    },
+    "upper=true": {
+      "model": "pitcher_plant_top"
+    }
+  }
+}

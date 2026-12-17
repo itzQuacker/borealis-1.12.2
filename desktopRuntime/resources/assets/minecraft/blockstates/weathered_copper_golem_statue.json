@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "facing=north,pose=0": {
+      "model": "weathered_copper_golem_statue"
+    },
+    "facing=north,pose=1": {
+      "model": "weathered_copper_golem_statue"
+    },
+    "facing=north,pose=2": {
+      "model": "weathered_copper_golem_statue"
+    },
+    "facing=north,pose=3": {
+      "model": "weathered_copper_golem_statue"
+    },
+    "facing=south,pose=0": {
+      "model": "weathered_copper_golem_statue"
+    },
+    "facing=south,pose=1": {
+      "model": "weathered_copper_golem_statue"
+    },
+    "facing=south,pose=2": {
+      "model": "weathered_copper_golem_statue"
+    },
+    "facing=south,pose=3": {
+      "model": "weathered_copper_golem_statue"
+    },
+    "facing=west,pose=0": {
+      "model": "weathered_copper_golem_statue"
+    },
+    "facing=west,pose=1": {
+      "model": "weathered_copper_golem_statue"
+    },
+    "facing=west,pose=2": {
+      "model": "weathered_copper_golem_statue"
+    },
+    "facing=west,pose=3": {
+      "model": "weathered_copper_golem_statue"
+    },
+    "facing=east,pose=0": {
+      "model": "weathered_copper_golem_statue"
+    },
+    "facing=east,pose=1": {
+      "model": "weathered_copper_golem_statue"
+    },
+    "facing=east,pose=2": {
+      "model": "weathered_copper_golem_statue"
+    },
+    "facing=east,pose=3": {
+      "model": "weathered_copper_golem_statue"
+    }
+  }
+}

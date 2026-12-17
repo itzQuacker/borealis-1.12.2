@@ -1,0 +1,14 @@
+{
+    "parent": "item/handheld",
+    "textures": {
+        "layer0": "items/gold_shovel"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "bc_netherite": 1
+            },
+            "model": "item/bc_netherite_shovel"
+        }
+    ]
+}

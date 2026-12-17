@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,full=false": {
+      "model": "beehive"
+    },
+    "facing=north,full=true": {
+      "model": "beehive_honey"
+    },
+    "facing=east,full=false": {
+      "model": "beehive",
+      "y": 90
+    },
+    "facing=east,full=true": {
+      "model": "beehive_honey",
+      "y": 90
+    },
+    "facing=south,full=false": {
+      "model": "beehive",
+      "y": 180
+    },
+    "facing=south,full=true": {
+      "model": "beehive_honey",
+      "y": 180
+    },
+    "facing=west,full=false": {
+      "model": "beehive",
+      "y": 270
+    },
+    "facing=west,full=true": {
+      "model": "beehive_honey",
+      "y": 270
+    }
+  }
+}

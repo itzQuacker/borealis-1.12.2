@@ -1,0 +1,23 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "LLL",
+    "GWG"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "W": {
+      "item": "minecraft:wool",
+      "data": 2
+    }
+  },
+  "result": {
+    "item": "minecraft:magenta_harness"
+  },
+  "group": "harness"
+}

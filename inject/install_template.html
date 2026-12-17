@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borealis Lite</title>
+<style>
+	:root { --bg: #0b0d12; --panel: #141821; --card: #1b2030; --border: #262c3d; --text: #e8ebf2; --dim: #8b93a7; --accent: #8b5cf6; }
+	* { box-sizing: border-box; }
+	body { margin: 0; min-height: 100vh; background: radial-gradient(900px 500px at 20% -10%, #22c55e22, transparent 60%), radial-gradient(900px 500px at 90% 0%, #8b5cf633, transparent 60%), var(--bg);
+		color: var(--text); font: 15px/1.55 Inter, "Segoe UI", Roboto, system-ui, sans-serif; display: flex; justify-content: center; padding: 32px 16px; }
+	main { width: 100%; max-width: 620px; }
+	h1 { margin: 0; font-size: 30px; letter-spacing: -.02em; }
+	h1 span { color: var(--accent); }
+	.sub { color: var(--dim); margin: 4px 0 24px; }
+	.card { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 20px; margin-bottom: 14px; }
+	h2 { font-size: 16px; margin: 0 0 10px; }
+	ol { margin: 0; padding-left: 20px; }
+	li { margin: 6px 0; }
+	.bm { display: inline-block; padding: 10px 18px; border-radius: 10px; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; cursor: grab; margin: 6px 0 10px; }
+	code { background: var(--card); padding: 1px 6px; border-radius: 5px; font-size: 13px; }
+	.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; }
+	.f { background: var(--card); border-radius: 10px; padding: 10px 12px; font-size: 13px; }
+	.f b { display: block; font-size: 14px; }
+	.f span { color: var(--dim); }
+	.note { color: var(--dim); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+	<h1>Borealis <span>Lite</span></h1>
+	<p class="sub">Looks-only mods for play.eaglercraftranked.com and eaglercraft.com. No combat or gameplay mods.</p>
+
+	<div class="card">
+		<h2>Add it (easiest on a Chromebook)</h2>
+		<ol>
+			<li>Show your bookmarks bar: press <code>Ctrl</code> + <code>Shift</code> + <code>B</code>.</li>
+			<li>Drag this button onto the bookmarks bar:<br><a class="bm" href="%%BOOKMARKLET%%" onclick="alert('Drag me to your bookmarks bar, then click it while you are on the game page.'); return false;">Borealis Lite</a></li>
+			<li>Open <code>play.eaglercraftranked.com</code> or <code>eaglercraft.com</code> and start the game, then click <b>Borealis Lite</b> in your bookmarks bar.</li>
+			<li>Press <code>Right Shift</code> to open the menu.</li>
+		</ol>
+		<p class="note">Click the bookmark again each time you reload the game page. Your settings are remembered.</p>
+	</div>
+
+	<div class="card">
+		<h2>Or as a userscript (loads by itself)</h2>
+		<p class="note" style="margin:0">Install the Tampermonkey extension, then add <code>borealis-lite.user.js</code> to it. It runs on play.eaglercraftranked.com and eaglercraft.com.</p>
+	</div>
+
+	<div class="card">
+		<h2>What's in it</h2>
+		<div class="grid">
+			<div class="f"><b>Keystrokes</b><span>WASD, mouse and space with CPS; Rounded, Outlined, Rainbow</span></div>
+			<div class="f"><b>CPS counter</b><span>Left and right clicks</span></div>
+			<div class="f"><b>FPS and clock</b><span>Frames, time, session</span></div>
+			<div class="f"><b>Crosshair</b><span>8 shapes; colour wheel with Gradient, Pulse, Rainbow</span></div>
+			<div class="f"><b>Zoom</b><span>Hold C (changeable)</span></div>
+			<div class="f"><b>Brightness</b><span>A brighter picture, like FullBright</span></div>
+			<div class="f"><b>Toggle sprint</b><span>Tap your sprint key once</span></div>
+			<div class="f"><b>Toggle sneak</b><span>Tap your sneak key once</span></div>
+			<div class="f"><b>CPS graph</b><span>Last 6 seconds, and your best ever</span></div>
+			<div class="f"><b>Session stats</b><span>Time, clicks, best CPS</span></div>
+			<div class="f"><b>Screenshot key</b><span>P saves a picture to Downloads</span></div>
+			<div class="f"><b>Music player</b><span>Play your own songs</span></div>
+			<div class="f"><b>Waypoints</b><span>B opens your saved places; pin them on screen, Nether coords worked out</span></div>
+			<div class="f"><b>Command shortcuts</b><span>Hold K, press 1-9: /ah, /sell, /home and your own</span></div>
+			<div class="f"><b>Multi keybinds</b><span>Several keys for every Lite action, plus extra keys for game controls and hits</span></div>
+			<div class="f"><b>Macros</b><span>Your own keys that send chat messages or commands</span></div>
+			<div class="f"><b>CPS limiter</b><span>Caps your clicks so click-limit rules never kick you</span></div>
+			<div class="f"><b>Combat timer</b><span>Counts down after you swing: safe to log out?</span></div>
+			<div class="f"><b>Click test</b><span>5, 10 and 30 second CPS tests with your best</span></div>
+			<div class="f"><b>Aim trainer</b><span>Practice targets: hits, accuracy, reaction time</span></div>
+			<div class="f"><b>Hitboxes</b><span>The game's F3+B hitboxes with one key (H), no F3 needed</span></div>
+		</div>
+		<p class="note">Hold and drag the menu or the HUD to move them. Everything runs on top of the game page; it never changes the game itself.</p>
+	</div>
+</main>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "parent": "item/crossbow_base",
+  "textures": {
+    "layer0": "items/bc_crossbow_arrow"
+  }
+}
